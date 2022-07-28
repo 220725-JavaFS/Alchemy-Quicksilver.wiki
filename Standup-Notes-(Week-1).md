@@ -18,9 +18,9 @@ Rhett
 > * Blockers: Issue with version of Java that was installed
 
 Ron
-> * Yesterday: 
-> * Today: 
-> * Blockers: None. 
+> * Yesterday: Figured out how to run Java 8 using current software.
+> * Today: Study notes/today's lecture for QC and at least one challenge 
+> * Blockers: None.  
 
 Nigel
 > * Yesterday: Worked with Github to gain familiarity and fix issue
@@ -33,4 +33,9 @@ Joris
 > * Yesterday: Brushed up on some Java fundamentals and thought about ideas from project 1.
 > * Today: Thinking more about how to complete my project and wanted to review day 2 notes. 
 > * Blockers: None at the moment. 
+
+Ron
+> * Yesterday: Worked out the issue I had with Github and connected to the maven project. Did a few challenges on Hackerrank.
+> * Today: Study notes from lectures for QC, plan for project0, review todays coding challenges. 
+> * Blockers: None. 
 

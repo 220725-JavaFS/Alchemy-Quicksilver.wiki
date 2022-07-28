@@ -1,7 +1,7 @@
 ### Standup Notes
 
 
-## Things discussed in Stand Up (07/27/22)
+## Stand Up (07/27/22)
 Jarib
 > * Yesterday: Resolved previous blocker
 > * Today: Continue studying notes
@@ -28,7 +28,7 @@ Ron
 > * Blockers: None.  
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-## Things discussed in Stand Up (07/28/22)
+## Stand Up (07/28/22)
 
 Joris
 > * Yesterday: Brushed up on some Java fundamentals and thought about ideas from project 1.

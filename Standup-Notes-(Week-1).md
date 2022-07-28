@@ -13,9 +13,9 @@ Joris
 > * Blockers: Javac command still not found
 
 Rhett
-> * Yesterday: 
-> * Today: 
-> * Blockers:  
+> * Yesterday: Getting familiar with Revature websites and technologies
+> * Today: Work on resolving Java issue
+> * Blockers: Issue with version of Java that was installed
 
 Ron
 > * Yesterday: 
@@ -23,8 +23,8 @@ Ron
 > * Blockers: None. 
 
 Nigel
-> * Yesterday: 
-> * Today: 
+> * Yesterday: Worked with Github to gain familiarity and fix issue
+> * Today: Continue getting familiar with technologies
 > * Blockers: None.
 
 Java C issues from Joris and Jarib.

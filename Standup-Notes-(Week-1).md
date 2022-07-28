@@ -34,7 +34,7 @@ No issues from me(besides working with GitHub to fix the issue),  Ron had no iss
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-Things discussed in Stand Up (07/28/22)
+## Things discussed in Stand Up (07/28/22)
 Joris
 > * Yesterday: Brushed up on some Java fundamentals and thought about ideas from project 1.
 > * Today: Thinking more about how to complete my project and wanted to review day 2 notes. 

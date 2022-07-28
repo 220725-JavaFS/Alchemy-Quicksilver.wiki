@@ -12,6 +12,11 @@ Joris
 > * Today: Work on resolving javac issue and review
 > * Blockers: Javac command still not found
 
+Nigel
+> * Yesterday: Worked with Github to gain familiarity and fix issue
+> * Today: Continue getting familiar with technologies
+> * Blockers: None
+
 Rhett
 > * Yesterday: Getting familiar with Revature websites and technologies
 > * Today: Work on resolving Java issue
@@ -22,13 +27,9 @@ Ron
 > * Today: Study notes/today's lecture for QC and at least one challenge 
 > * Blockers: None.  
 
-Nigel
-> * Yesterday: Worked with Github to gain familiarity and fix issue
-> * Today: Continue getting familiar with technologies
-> * Blockers: None.
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Things discussed in Stand Up (07/28/22)
+
 Joris
 > * Yesterday: Brushed up on some Java fundamentals and thought about ideas from project 1.
 > * Today: Thinking more about how to complete my project and wanted to review day 2 notes. 

@@ -44,5 +44,25 @@ Ron
 Joris
 > * Yesterday: Brushed up on access modifiers and notes from 07/28
 > * Today: Laying out the skeleton of project one 
-> * Blockers: None at the moment.
+> * Blockers: Unfamiliar with required tech/software for the project.
+
+Ron
+> * Yesterday: Reviewed the notes and studied.
+> * Today: Today he plans to get a little more study and create a layout for the project and do more challenges. 
+> * Blockers: None.
+
+Nigel
+> * Yesterday: Worked on hackerack coding challenge.
+> * Today: Continue getting familiar with technologies and studying coding challenges. 
+> * Blockers: None
+
+Matthew
+> * Yesterday: Started putting together a plan for the project. Blocker is learning tech/software. 
+> * Today: Today want to put user story and class structures together.
+> * Blockers: Unfamiliar with required tech/software for the project.
+
+Jarib
+> * Yesterday: Hackerack challenges, and began the project by layout out details and forming Interfaces, and creating methods.
+> * Today: Continue getting familiar with technologies, and working on project after training.
+> * Blockers: Unfamiliar with required tech/software for the project.
 

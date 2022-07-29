@@ -40,3 +40,9 @@ Ron
 > * Today: Study notes from lectures for QC, plan for project0, review todays coding challenges. 
 > * Blockers: None. 
 
+## Stand Up (07/29/22)
+Joris
+> * Yesterday: Brushed up on access modifiers and notes from 07/28
+> * Today: Laying out the skeleton of project one 
+> * Blockers: None at the moment.
+

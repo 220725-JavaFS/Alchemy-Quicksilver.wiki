@@ -10,5 +10,9 @@ Joris (08/01)
 
 
 * Jarib Rivas - Studied lecture notes over the weekend and went over Friday's video lecture. No blockers. Plans to continue project0 today after training.
-* Ron Ycong - 
+
+Ron (08/01)
+> * Yesterday: Studied notes for QC and did some planning for project 0
+> * Today: Go over more notes for QC and 1on1.  Also set up the 3 tier system for project 0 and coding for Driver/controller roles.
+> * Blocker: none.
 

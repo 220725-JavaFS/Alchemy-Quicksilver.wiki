@@ -39,9 +39,9 @@ Matthew Nelson
 > * Blockers: None at this time
 
 Joris 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: Reviewed class notes and thought about structure for project 0
+> * Today: Working on project 0 and review daily notes (if we get to lecture after 1 on 1's)
+> * Blockers: Personal life things
 
 Jarib Rivas 
 > * Yesterday: Reviewed over notes a bit more. 

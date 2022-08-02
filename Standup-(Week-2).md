@@ -44,9 +44,9 @@ Joris
 > * Blockers: 
 
 Jarib Rivas 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: Reviewed over notes a bit more. 
+> * Today: Plan to work on Project0 and finish the controller section.
+> * Blockers: No blockers.
 
 Ron 
 > * Yesterday: 

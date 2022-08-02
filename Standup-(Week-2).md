@@ -48,7 +48,7 @@ Jarib Rivas
 > * Today: Plan to work on Project0 and finish the controller section.
 > * Blockers: No blockers.
 
-Ron 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+Ron Ycong
+> * Yesterday: Quick review notes for 1on1 and worked on project 0
+> * Today: take notes on SQL, plan database, continue project 0
+> * Blockers: no blockers

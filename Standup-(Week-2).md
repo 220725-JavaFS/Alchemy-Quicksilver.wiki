@@ -20,7 +20,7 @@ Jarib Rivas
 > * Today: Plans to continue project0 today after training.
 > * No blockers. 
 
-Ron 
+Ron Ycong
 > * Yesterday: Studied notes for QC and did some planning for project 0
 > * Today: Go over more notes for QC and 1on1.  Also set up the 3 tier system for project 0 and coding for Driver/controller roles.
 > * Blockers: None.

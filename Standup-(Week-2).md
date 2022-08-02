@@ -1,4 +1,4 @@
-* Nigel Barnes - Reviewed and studied notes for project and QC. No blockers at this time. Hopes to review information for QC, assessment, and one-on-one. 
+* Nigel Barnes (08/01) - Reviewed and studied notes for project and QC. No blockers at this time. Hopes to review information for QC, assessment, and one-on-one. 
 * Rhett Erisman - 
 * Matthew Nelson (8/1) - Reviewed DAO design pattern, No blockers at this time, Plan to start turning user stories into code
 

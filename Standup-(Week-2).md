@@ -25,3 +25,30 @@ Ron
 > * Today: Go over more notes for QC and 1on1.  Also set up the 3 tier system for project 0 and coding for Driver/controller roles.
 > * Blockers: None.
 
+
+## Stand Up (08/02/22)
+
+Nigel Barnes 
+> * Yesterday: Continued to work on Project 0, reviewed notes from QC. 
+> * Today: Will take notes on SQL and continue on Project 0.
+> * Blockers: Lack of sleep. 
+
+Matthew Nelson 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Joris 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Jarib Rivas 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Ron 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 

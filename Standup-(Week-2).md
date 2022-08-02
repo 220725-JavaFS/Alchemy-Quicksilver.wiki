@@ -34,9 +34,9 @@ Nigel Barnes
 > * Blockers: Lack of sleep. 
 
 Matthew Nelson 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: Reviewed Java specific language features
+> * Today: Continue working on Project 0
+> * Blockers: None at this time
 
 Joris 
 > * Yesterday: 

@@ -71,9 +71,9 @@ Joris
 > * Blockers: Personal life things
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed 3-tier architecture video. Continue working on Project0 trying to add 3-tier architecture file structure.
+> * Today: Continue working on project0 and review Tuesday's lecture/notes.
+> * Blockers: No blockers.
 
 Ron Ycong
 > * Yesterday: finished configuring Dbeaver and the details for project 0 and wrote minimal code.

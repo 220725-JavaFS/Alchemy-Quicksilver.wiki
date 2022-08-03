@@ -61,9 +61,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Designed database schema
+> * Today: More coding for P0
+> * Blockers: Only missing the link between java to db
 
 Joris 
 > * Yesterday:

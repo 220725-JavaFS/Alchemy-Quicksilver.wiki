@@ -66,9 +66,9 @@ Matthew Nelson
 > * Blockers: Only missing the link between java to db
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed notes from yesterday
+> * Today: Planning to do work on P0
+> * Blockers: Personal life things
 
 Jarib Rivas 
 > * Yesterday:

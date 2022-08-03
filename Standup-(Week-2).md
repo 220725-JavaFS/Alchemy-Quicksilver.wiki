@@ -56,9 +56,9 @@ Ron Ycong
 ## Stand Up (08/03/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Worked a little more with Project 0 design.
+> * Today: Ready to learn more with databases.
+> * Blockers: Can't see videos on Rev Pro. 
 
 Matthew Nelson 
 > * Yesterday: Designed database schema

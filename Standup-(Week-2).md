@@ -52,3 +52,30 @@ Ron Ycong
 > * Yesterday: Quick review notes for 1on1 and worked on project 0
 > * Today: take notes on SQL, plan database, continue project 0
 > * Blockers: no blockers
+
+## Stand Up (08/03/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

@@ -104,6 +104,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: went over db in dbeaver and configuring. Continued to work on project and will have to rework.
+> * Today: work on db for project 0 and continue Java portions. 
+> * Blockers: No blockers

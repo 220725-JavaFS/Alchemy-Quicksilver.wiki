@@ -81,7 +81,7 @@ Ron Ycong
 > * Blockers: no blockers
 
 
-## Stand Up (8/4/22)
+## Stand Up (08/04/22)
 
 Nigel Barnes 
 > * Yesterday: 

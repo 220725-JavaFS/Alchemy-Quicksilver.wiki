@@ -94,9 +94,9 @@ Matthew Nelson
 > * Blockers: None at this time
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked a bit on project0
+> * Today: Work more on project 0, review SQL statements from 08/03/22
+> * Blockers: Personal Life
 
 Jarib Rivas 
 > * Yesterday: Worked on studying a tad bit. Wasn't able to get much done due to traveling.

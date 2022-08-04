@@ -84,9 +84,9 @@ Ron Ycong
 ## Stand Up (08/04/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Studied 2nd NF and looked more at the Project 0 to assess where I am.
+> * Today: Ready to learn more with databases and hopefully connect to Java.
+> * Blockers: Didn't have access with videos.
 
 Matthew Nelson 
 > * Yesterday: Progress on the project

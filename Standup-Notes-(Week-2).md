@@ -89,9 +89,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Progress on the project
+> * Today: Continue making progress
+> * Blockers: None at this time
 
 Joris 
 > * Yesterday:

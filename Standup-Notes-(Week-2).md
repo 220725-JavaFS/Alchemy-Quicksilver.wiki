@@ -99,9 +99,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on studying a tad bit. Wasn't able to get much done due to traveling.
+> * Today: Plan to work on project0.
+> * Blockers: RevPro and Video issues.
 
 Ron Ycong
 > * Yesterday: went over db in dbeaver and configuring. Continued to work on project and will have to rework.

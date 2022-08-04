@@ -79,3 +79,31 @@ Ron Ycong
 > * Yesterday: finished configuring Dbeaver and the details for project 0 and wrote minimal code.
 > * Today: Going to work on setting up DB for project 0 and heavy work on project 0.
 > * Blockers: no blockers
+
+
+## Stand Up (8/4/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

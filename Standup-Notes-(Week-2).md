@@ -111,9 +111,9 @@ Ron Ycong
 ## Stand Up (08/05/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Focused more on the Project 0 plan and created some more code.
+> * Today: Working with connecting a new database to my project. 
+> * Blockers: No blockers at this time. 
 
 Matthew Nelson 
 > * Yesterday: Made my database schema

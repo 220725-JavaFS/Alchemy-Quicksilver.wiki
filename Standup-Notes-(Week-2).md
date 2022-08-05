@@ -131,6 +131,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: continued working project 0 and refactor my layout
+> * Today: continue working project 0 and setup DB and connection 
+> * Blockers: No blockers

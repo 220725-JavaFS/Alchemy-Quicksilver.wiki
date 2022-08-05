@@ -121,9 +121,9 @@ Matthew Nelson
 > * Blockers: none at this time
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on project 0
+> * Today: Working more on project 0 and review and deficiencies areas from lecture notes
+> * Blockers: Personal Life
 
 Jarib Rivas 
 > * Yesterday: Worked on project0 (3tier architecture coding)/mostly the model and controller sections.

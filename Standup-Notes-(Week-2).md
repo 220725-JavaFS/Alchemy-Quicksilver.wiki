@@ -116,9 +116,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Made my database schema
+> * Today: Connect to database
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday:

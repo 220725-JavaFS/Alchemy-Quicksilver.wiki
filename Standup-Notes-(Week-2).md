@@ -126,9 +126,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on project0 (3tier architecture coding)/mostly the model and controller sections.
+> * Today: Plan to work on project0 service and repo section. And try to create database architecture and connect.
+> * Blockers: No blockers
 
 Ron Ycong
 > * Yesterday: continued working project 0 and refactor my layout

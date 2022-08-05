@@ -108,7 +108,7 @@ Ron Ycong
 > * Today: work on db for project 0 and continue Java portions. 
 > * Blockers: No blockers
 
-## Stand Up (8/5/22)
+## Stand Up (08/05/22)
 
 Nigel Barnes 
 > * Yesterday: 

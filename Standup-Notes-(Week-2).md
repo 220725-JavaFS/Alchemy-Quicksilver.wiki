@@ -107,3 +107,30 @@ Ron Ycong
 > * Yesterday: went over db in dbeaver and configuring. Continued to work on project and will have to rework.
 > * Today: work on db for project 0 and continue Java portions. 
 > * Blockers: No blockers
+
+## Stand Up (8/5/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

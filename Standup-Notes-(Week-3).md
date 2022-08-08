@@ -21,6 +21,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on project0 on all tiers. Studied for 1on1s/quiz
+> * Today: Continue working on project0, dao layers and testing (possible refactor depending on time constraints).
+> * Blockers: no blockers

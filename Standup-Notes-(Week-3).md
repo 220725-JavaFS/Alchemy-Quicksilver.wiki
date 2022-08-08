@@ -1,4 +1,4 @@
-## Stand Up (date)
+## Stand Up (08/08/22)
 
 Nigel Barnes 
 > * Yesterday: 

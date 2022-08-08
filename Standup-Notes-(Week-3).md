@@ -6,9 +6,9 @@ Nigel Barnes
 > * Blockers: Still struggling on Project 0.
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: controller layer and stubs for service layer
+> * Today: finish service layer and stubs for dao layer, stretch to finish dao layer
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday:

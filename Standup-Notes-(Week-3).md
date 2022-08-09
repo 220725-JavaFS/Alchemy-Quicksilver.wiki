@@ -16,9 +16,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on project connection to database. and continued working on project functioning.
+> * Today: continue working on projects services and controllers.
+> * Blockers: appointments out of the city.
 
 Ron Ycong
 > * Yesterday: worked on project0 on all tiers. Studied for 1on1s/quiz

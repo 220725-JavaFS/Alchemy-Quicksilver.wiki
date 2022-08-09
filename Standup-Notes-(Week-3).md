@@ -24,3 +24,30 @@ Ron Ycong
 > * Yesterday: worked on project0 on all tiers. Studied for 1on1s/quiz
 > * Today: Continue working on project0, dao layers and testing (possible refactor depending on time constraints).
 > * Blockers: no blockers
+
+## Stand Up (08/09/22)
+
+Nigel Barnes 
+> * Yesterday:
+> * Today: 
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Ron Ycong
+> * Yesterday: 
+> * Today: 
+> * Blockers: 

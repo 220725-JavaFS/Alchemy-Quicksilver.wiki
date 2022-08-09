@@ -35,7 +35,7 @@ Nigel Barnes
 Matthew Nelson 
 > * Yesterday: Finished service layer, and all stubs and some functions done for dao layer
 > * Today: finish final touches and presentation
-> * Blockers: Time
+> * Blockers: Time and focus
 
 Joris 
 > * Yesterday:

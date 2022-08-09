@@ -33,9 +33,9 @@ Nigel Barnes
 > * Blockers: Some of the calls to the database aren't working properly. 
 
 Matthew Nelson 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: Finished service layer, and all stubs and some functions done for dao layer
+> * Today: finish final touches and presentation
+> * Blockers: Time
 
 Joris 
 > * Yesterday:

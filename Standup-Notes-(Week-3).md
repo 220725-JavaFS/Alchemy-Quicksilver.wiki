@@ -11,9 +11,9 @@ Matthew Nelson
 > * Blockers: none at this time
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Studied for QC worked on Project DAO
+> * Today: Worked on the project
+> * Blockers: Lack of knowledge but I'm learning
 
 Jarib Rivas 
 > * Yesterday: worked on project connection to database. and continued working on project functioning.

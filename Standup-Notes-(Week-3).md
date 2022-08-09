@@ -28,9 +28,9 @@ Ron Ycong
 ## Stand Up (08/09/22)
 
 Nigel Barnes 
-> * Yesterday:
-> * Today: 
-> * Blockers: 
+> * Yesterday: Worked exclusively on Project 0 for a very long time.
+> * Today: Will continue to work with Project 0 until it is finished.
+> * Blockers: Some of the calls to the database aren't working properly. 
 
 Matthew Nelson 
 > * Yesterday: 

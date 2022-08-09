@@ -38,9 +38,9 @@ Matthew Nelson
 > * Blockers: Time and focus
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Continued working on project 1 and reviewed quiz 2
+> * Today: Obtaining a MVP on project 1
+> * Blockers: time.
 
 Jarib Rivas 
 > * Yesterday: 

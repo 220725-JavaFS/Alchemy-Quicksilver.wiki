@@ -20,7 +20,7 @@
 > * How can I make the next Sprint better?
 
 
-### Joris 
+### Joris Powathil
 > *  Was I organized in my approach to completing Sprint tasks?
 
 > *  What things that I tried really worked well for me during the project?

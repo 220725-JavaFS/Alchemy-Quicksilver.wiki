@@ -20,13 +20,13 @@
 
 ## Joris Powathil
 > * Was I organized in my approach to completing Sprint tasks?
-> *
+> * As I approached closer to the deadline I found myself becoming more organized. 
 > * What things that I tried really worked well for me during the project?
-> *
+> *Things that worked well for me were bouncing ideas off of peers and setting goals on specific days to complete
 > * What happened during the Sprint that I didn't expect?
-> *
+> * Issues that teammates were having, I found I was as well. Having direct communication with others that are working on a similar project was very beneficial.
 > * How can I make the next Sprint better?
-> *
+> *I can do better the next sprint by being more specific in my goals and blockers. I noticed by directly addressing them in the sprint they were better resolved in my code.
 
 ## Jarib Rivas 
 > * Was I organized in my approach to completing Sprint tasks?

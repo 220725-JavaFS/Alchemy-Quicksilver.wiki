@@ -1,12 +1,12 @@
 ## Nigel Barnes 
-> * 1. Was I organized in my approach to completing Sprint tasks?
-> * I was organized in my approach, but my scope was far too broad. Due to being too broad, I wasn't really sure on what side of the program I should start (User or database) and flipped back and forth causing a bit of confusion.
-> * 2. What things that I tried really worked well for me during the project?
-> * I enjoyed making the word document to better know where to put all my information. I also really liked that my login worked perfectly.
-> * 3. What happened during the Sprint that I didn't expect?
-> * In one of my earlier versions, my program infinitely looped for a reason I didn't know. I fixed it, of course, but it was rough.
-> * 4. How can I make the next Sprint better?
-> * Communicate more with my Scrum team and actually explain what I need help with. 
+> * Was I organized in my approach to completing Sprint tasks?
+> * 1. I was organized in my approach, but my scope was far too broad. Due to being too broad, I wasn't really sure on what side of the program I should start (User or database) and flipped back and forth causing a bit of confusion.
+> * What things that I tried really worked well for me during the project?
+> * 2. I enjoyed making the word document to better know where to put all my information. I also really liked that my login worked perfectly.
+> * What happened during the Sprint that I didn't expect?
+> * 3. In one of my earlier versions, my program infinitely looped for a reason I didn't know. I fixed it, of course, but it was rough.
+> * How can I make the next Sprint better?
+> * 4. Communicate more with my Scrum team and actually explain what I need help with. 
 
 ## Matthew Nelson 
 > * Was I organized in my approach to completing Sprint tasks?

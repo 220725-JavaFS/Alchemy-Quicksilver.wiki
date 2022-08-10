@@ -48,6 +48,6 @@ Jarib Rivas
 > * Blockers: 
 
 Ron Ycong
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: continued working on project 0. Started to debug.
+> * Today: finish out dao layer and debugging.
+> * Blockers: time

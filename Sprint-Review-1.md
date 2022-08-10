@@ -10,13 +10,13 @@
 
 ## Matthew Nelson 
 > * Was I organized in my approach to completing Sprint tasks?
-> *
+>   - I would say that I was fairly organized with my tasks
 > * What things that I tried really worked well for me during the project?
-> *
+>   - Working from the service layer down to the dao worked well to help me only write what I need
 > * What happened during the Sprint that I didn't expect?
-> *
+>   - I didn't expect how well the three-tier arch helped me keep my code orginized
 > * How can I make the next Sprint better?
-> *
+>   - I would like to get more work done earlier so that I can communicate with my team more about the problems we are all having
 
 ## Joris Powathil
 > * Was I organized in my approach to completing Sprint tasks?

@@ -46,4 +46,4 @@
 
 > *  What happened during the Sprint that I didn't expect?All the bugs after getting to the database. My understanding of the flow of data with object. Also, time management for the exceptions/errors.
 
-> * How can I make the next Sprint better? Next time, the planning of per section w/functions in conjunction within the timeline. Working user roles through the layers and quick testing after each completed task.
+> * How can I make the next Sprint better? Next time, the planning of per section w/functions in conjunction within the timeline. Working user roles through the layers and quick testing after each completed task. Way more communication and more check points based on Standups.

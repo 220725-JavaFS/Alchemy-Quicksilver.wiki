@@ -30,13 +30,16 @@
 
 ## Jarib Rivas 
 > * Was I organized in my approach to completing Sprint tasks?
-> *
+> * My approach to completing Sprint tasks was not organized at all. For this reason, I change rewrote my code many times again with different approaches. Although using the 3-tier architecture did help me keep my code organized.
+
 > * What things that I tried really worked well for me during the project?
-> *
+> * Some things that worked really well for me in this project are using the 3-tier architecture, starting with controllers and then working to DAOs/repos. But I also did it vice versa, which found a tad helpful as well. Another thing that help me debug many issues I encounter was creating main methods in each class file, and running the file locally. This helps me test the code before moving on.
+
 > * What happened during the Sprint that I didn't expect?
-> *
+> * Many bug issues had to be resolved. And the time needed for the project, I did not anticipate much time would be needed for it. 
+
 > * How can I make the next Sprint better?
-> *
+> * Set a schedule and make a plan quickly. Stick to the plan, and begin working on the project sooner. Also, talk about actual blockers that were encountered, and spend more time during stand-ups and team meetings to discuss more about issues/blockers. 
 
 
 ## Ron Ycong

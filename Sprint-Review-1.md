@@ -40,7 +40,7 @@
 
 
 ### Ron Ycong
-> *  Was I organized in my approach to completing Sprint tasks? I was not organized in my approach in completing how I learned I should have been towards the end of this sprint. I was more reactive in my actions based on what due dates when I could of been more prepared if I was proactive in schedule.    
+> *  Was I organized in my approach to completing Sprint tasks? I was not organized in my planning to complete certain tasks to complete the sprint effectively. What I learned towards the end of this sprint is very valuable. I was more reactive in my actions based on what due dates when I could of been more prepared if I was proactive in schedule.    
 
 > *  What things that I tried really worked well for me during the project? Applying the knowledge from the demos to my project(3 tier and SQL). Understanding the concepts, researching and asking for help.
 

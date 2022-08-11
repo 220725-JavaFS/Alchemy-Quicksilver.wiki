@@ -2,9 +2,9 @@
 
 Nigel Barnes
 
-Yesterday:
-Today:
-Blockers:
+> * Yesterday:
+> * Today:
+> * Blockers:
 
 Matthew Nelson
 

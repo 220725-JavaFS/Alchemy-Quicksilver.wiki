@@ -2,30 +2,25 @@
 
 Nigel Barnes
 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Goals for Sprint:
+> * Plan for Sprint:
 
 Matthew Nelson
 
-Yesterday:
-Today:
-Blockers:
+> * Goals for Sprint:
+> * Plan for Sprint:
 
 Joris
 
-Yesterday:
-Today:
-Blockers:
+> * Goals for Sprint:
+> * Plan for Sprint:
 
 Jarib Rivas
 
-Yesterday:
-Today:
-Blockers:
+> * Goals for Sprint:
+> * Plan for Sprint:
 
 Ron Ycong
 
-Yesterday:
-Today:
-Blockers:
+> * Goals for Sprint:
+> * Plan for Sprint:

@@ -51,3 +51,12 @@ Ron Ycong
 > * Yesterday: continued working on project 0. Started to debug.
 > * Today: finish out dao layer and debugging.
 > * Blockers: time
+
+## Sprint Planning (8/11/22)
+> * Group timelines for the project (ie. timelines for comparing smaller parts of the project rather than teaming up for the last day of the project.
+> * Look over and plan the project over the weekend and compare after the lecture on Monday (8/15/22)
+>   - If not ready on Monday, can push it to Tuesday
+> * Confirm with Tim the meaning of the line "File-based or programmatic configuration of entities" in the requirements
+>   - ORM reading a json would work, as would having a menu to setup the object.  (ie. don't hardcode your objects)
+> * Confirm with Tim how the OAM and DAO layer interact
+>   - ORM replaces jdbc in the application's dao layer, and the ORM will have its own 3 tier arch

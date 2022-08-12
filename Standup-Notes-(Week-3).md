@@ -74,9 +74,9 @@ Matthew Nelson
 > * Blockers:
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Started looking over QC notes for the weekend and reviewed project requirements.
+> * Today: Planning to spend ~2 hour per weekend day studying. Also going to take time to study structure and create repositories for my project over the weekend.
+> * Blockers: None currently. 
 
 Jarib Rivas 
 > * Yesterday:

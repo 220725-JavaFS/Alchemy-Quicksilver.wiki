@@ -64,9 +64,9 @@ Ron Ycong
 ## Stand Up (08/12/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Went over the idea of Project 1 and kind of came up with a focus/topic. 
+> * Today: Plan to review around with notes today to construct a good plan. 
+> * Blockers: I guess none right now. 
 
 Matthew Nelson 
 > * Yesterday: Project ideas and review of Mokito's mocking usage

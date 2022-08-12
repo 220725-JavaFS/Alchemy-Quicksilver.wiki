@@ -85,5 +85,5 @@ Jarib Rivas
 
 Ron Ycong
 > * Yesterday: Went over briefly some of points of p1, caught up on notes.
-> * Today:Research the components of the project. Figure out idea for the front end. 
+> * Today:Research the components of the project. Figure out idea for the front end. Do a couple challenges. 
 > * Blockers:Not really understanding the whole of the project

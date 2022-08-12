@@ -69,9 +69,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Project ideas and review of Mokito's mocking usage
+> * Today: maybe user stories, initing repos
+> * Blockers: a couple of concept understandings for the project
 
 Joris 
 > * Yesterday: Started looking over QC notes for the weekend and reviewed project requirements.

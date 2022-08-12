@@ -60,3 +60,30 @@ Ron Ycong
 >   - ORM reading a json would work, as would having a menu to setup the object.  (ie. don't hardcode your objects)
 > * Confirm with Tim how the OAM and DAO layer interact
 >   - ORM replaces jdbc in the application's dao layer, and the ORM will have its own 3 tier arch
+
+## Stand Up (date)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

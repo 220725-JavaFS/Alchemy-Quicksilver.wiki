@@ -79,9 +79,9 @@ Joris
 > * Blockers: None currently. 
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: reviewed notes/videos from week 2 and week 3 Day 2 and partial Day 3. Still do not fully understand project 1.
+> * Today: review notes/videos for Week 3 day 3 and day 4. Begin project 1.
+> * Blockers: Not fully understanding previous concepts learned. 
 
 Ron Ycong
 > * Yesterday: Went over briefly some of points of p1, caught up on notes.

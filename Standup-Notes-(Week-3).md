@@ -61,7 +61,7 @@ Ron Ycong
 > * Confirm with Tim how the OAM and DAO layer interact
 >   - ORM replaces jdbc in the application's dao layer, and the ORM will have its own 3 tier arch
 
-## Stand Up (date)
+## Stand Up (08/12/22)
 
 Nigel Barnes 
 > * Yesterday: 

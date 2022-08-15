@@ -6,9 +6,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Setup project
+> * Today: Stubs for orm, mabye get json reading in
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday:

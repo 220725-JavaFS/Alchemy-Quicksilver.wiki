@@ -1,9 +1,9 @@
 ## Stand Up (8/15/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Setting up project. Attempted to understand what the requirements are.
+> * Today: Ready for QC stuff. 
+> * Blockers: None so far. 
 
 Matthew Nelson 
 > * Yesterday: Setup project

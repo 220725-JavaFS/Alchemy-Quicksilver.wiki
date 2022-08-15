@@ -21,6 +21,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: researched components for P1, ORM, examples of integrating ORM. Studied for QC
+> * Today: get models done and controller layer with stubs/some functionality.
+> * Blockers: Understanding the required components for p1.  Trying to understand the flow of each technology.

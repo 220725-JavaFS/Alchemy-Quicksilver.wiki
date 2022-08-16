@@ -16,9 +16,9 @@ Joris
 > * Blockers: No blockers. 
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on project0 during the weekend. And studied a tad bit for QC.
+> * Today: Would like to get started on project 1.
+> * Blockers: Connection closed for project 0. Found out I was missing an '!' on my connections file. 
 
 Ron Ycong
 > * Yesterday: researched components for P1, ORM, examples of integrating ORM. Studied for QC

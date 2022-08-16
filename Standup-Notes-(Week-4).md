@@ -48,6 +48,6 @@ Jarib Rivas
 > * Blockers: Busy day (life issues).
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on project very minimal. More researching for a better understanding. Studied
+> * Today: start coding/stubbing layers with JUnit.  
+> * Blockers: If any, understanding structure of the project.

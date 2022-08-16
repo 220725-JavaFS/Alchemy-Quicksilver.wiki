@@ -11,9 +11,9 @@ Matthew Nelson
 > * Blockers: none at this time
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed QC notes from week 2 and then worked on project
+> * Today: Presenting my project0 after work, and then focusing on project1. Also wanted to review notes from today.
+> * Blockers: No blockers. 
 
 Jarib Rivas 
 > * Yesterday:

@@ -28,9 +28,9 @@ Ron Ycong
 ## Stand Up (08/16/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Looked more at the notes over the last week.
+> * Today: Will most likely actually work more notes today and begin planning better for Project 1. 
+> * Blockers: I am having a few issues starting here. 
 
 Matthew Nelson 
 > * Yesterday: Project planning

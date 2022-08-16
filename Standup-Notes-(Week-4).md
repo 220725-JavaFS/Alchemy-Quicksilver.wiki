@@ -43,9 +43,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Pushed project0 on github. Studied a bit lecture notes. Started project1 repos on github.
+> * Today: Plan to work on project1. And continue moving forward.
+> * Blockers: Busy day (life issues).
 
 Ron Ycong
 > * Yesterday:

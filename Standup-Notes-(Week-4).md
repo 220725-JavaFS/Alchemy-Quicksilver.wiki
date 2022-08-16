@@ -38,9 +38,9 @@ Matthew Nelson
 > * Blockers: how to read a json file as needed
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Finished p0 refactor, reviewed quizz and watched videos on how to build an ORM
+> * Today: Build a repository and review reflection API lecture. 
+> * Blockers: None.
 
 Jarib Rivas 
 > * Yesterday: Pushed project0 on github. Studied a bit lecture notes. Started project1 repos on github.

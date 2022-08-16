@@ -33,9 +33,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Project planning
+> * Today: Would like to add my file reading to configure the database reading
+> * Blockers: how to read a json file as needed
 
 Joris 
 > * Yesterday:

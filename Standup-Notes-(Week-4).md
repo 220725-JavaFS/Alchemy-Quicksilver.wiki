@@ -62,9 +62,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: Set up dependancies
+> * Today: more p1 work on orm
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday: Finished project0 presentation. Started a repository for project1 webapp.

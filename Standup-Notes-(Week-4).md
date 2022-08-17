@@ -77,7 +77,7 @@ Jarib Rivas
 > * Blockers: 
 
 Ron Ycong
-> * Yesterday: 
-> * Today: 
-> * Blockers:
+> * Yesterday: installed postman and docker. Figured out my issue with pom. worked on p1 project.
+> * Today: Going to continue on p1, service and orm.
+> * Blockers: no blockers
 

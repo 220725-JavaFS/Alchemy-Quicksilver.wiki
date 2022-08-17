@@ -51,3 +51,33 @@ Ron Ycong
 > * Yesterday: Worked on project very minimal. More researching for a better understanding. Studied
 > * Today: start coding/stubbing layers with JUnit.  
 > * Blockers: If any, understanding structure of the project.
+
+
+
+## Stand Up (08/17/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
+
+Joris 
+> * Yesterday: Finished project0 presentation. Started a repository for project1 webapp.
+> * Today: Reviewing daily notes and continue work onto the project1.
+> * Blockers: No blockers. 
+
+Jarib Rivas 
+> * Yesterday:
+> * Today: 
+> * Blockers: 
+
+Ron Ycong
+> * Yesterday: 
+> * Today: 
+> * Blockers:
+

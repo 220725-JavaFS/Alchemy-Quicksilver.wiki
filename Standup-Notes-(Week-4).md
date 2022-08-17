@@ -57,9 +57,9 @@ Ron Ycong
 ## Stand Up (08/17/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today: 
-> * Blockers: 
+> * Yesterday: Looked at more notes from yesterday and rewatched the video.
+> * Today: Will focus a lot more on the Project today. 
+> * Blockers: None so far, yet.
 
 Matthew Nelson 
 > * Yesterday: Set up dependancies

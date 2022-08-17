@@ -72,9 +72,9 @@ Joris
 > * Blockers: No blockers. 
 
 Jarib Rivas 
-> * Yesterday:
-> * Today: 
-> * Blockers: 
+> * Yesterday: uploaded dependencies unto projectone. Reviewed reflections.
+> * Today: Add methods and variables in to the project. Add unit testing.
+> * Blockers: No blockers.
 
 Ron Ycong
 > * Yesterday: installed postman and docker. Figured out my issue with pom. worked on p1 project.

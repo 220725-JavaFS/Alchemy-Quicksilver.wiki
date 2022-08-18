@@ -94,9 +94,9 @@ Matthew Nelson
 > * Blockers: time and focus
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: I wroekd on project one and started on webapp controllers.
+> * Today: Plan on working on ORM
+> * Blockers: None yet.
 
 Jarib Rivas 
 > * Yesterday:

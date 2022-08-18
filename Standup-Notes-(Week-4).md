@@ -84,9 +84,9 @@ Ron Ycong
 ## Stand Up (8/18/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Did some planning more planning with the project.
+> * Today: Will fully work with project 1.
+> * Blockers: Confusion with ORM. 
 
 Matthew Nelson 
 > * Yesterday: Setup dependencies

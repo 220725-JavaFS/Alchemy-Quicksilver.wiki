@@ -89,9 +89,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Setup dependencies
+> * Today: Start on orm controller
+> * Blockers: time and focus
 
 Joris 
 > * Yesterday:

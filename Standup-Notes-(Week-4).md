@@ -99,9 +99,9 @@ Joris
 > * Blockers: None yet.
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Set up the WebAPP in java and dependencies for project1 .
+> * Today: Continue working on WebAPP in java for JsON manipulation
+> * Blockers: No blockers yet.
 
 Ron Ycong
 > * Yesterday:

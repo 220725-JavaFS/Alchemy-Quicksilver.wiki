@@ -104,7 +104,7 @@ Jarib Rivas
 > * Blockers: No blockers yet.
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on controller for web app and dao orm
+> * Today: get "localhost connect issue" figured out, continue working p1
+> * Blockers: local host wont connect
 

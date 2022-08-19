@@ -131,6 +131,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on dao/service, overviewed testing and logging.
+> * Today: continue from yesterday from dao/service and focus on orm. Would like to put db together.
+> * Blockers: some understanding of how to implement, need more research

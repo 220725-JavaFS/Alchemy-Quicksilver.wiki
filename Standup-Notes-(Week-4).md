@@ -108,3 +108,29 @@ Ron Ycong
 > * Today: get "localhost connect issue" figured out, continue working p1
 > * Blockers: local host wont connect
 
+## Stand Up (8/19/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

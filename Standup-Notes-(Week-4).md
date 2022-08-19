@@ -111,9 +111,9 @@ Ron Ycong
 ## Stand Up (8/19/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Finally put code down on the Project 1 to finally understand the ORM. 
+> * Today: Working more with ORM stuff. 
+> * Blockers: I'm confusing myself with my code. 
 
 Matthew Nelson 
 > * Yesterday:

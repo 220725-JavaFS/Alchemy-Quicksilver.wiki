@@ -121,9 +121,9 @@ Matthew Nelson
 > * Blockers: none now
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Continued work on project1 using the json mapping demo
+> * Today: Plan on working on the project a little but more work to be done on the weekend.
+> * Blockers: Family obligations this weekend
 
 Jarib Rivas 
 > * Yesterday:

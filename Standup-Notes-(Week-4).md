@@ -116,9 +116,9 @@ Nigel Barnes
 > * Blockers: I'm confusing myself with my code. 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Started controller layer of the orm
+> * Today: more code
+> * Blockers: none now
 
 Joris 
 > * Yesterday:

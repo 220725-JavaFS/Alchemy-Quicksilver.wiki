@@ -126,9 +126,9 @@ Joris
 > * Blockers: Family obligations this weekend
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on the WebAPP project files. Setting the post, get, and other methods.
+> * Today: Continue working on WebAPP project files and try to complete.
+> * Blockers: Time constraints.
 
 Ron Ycong
 > * Yesterday: worked on dao/service, overviewed testing and logging.

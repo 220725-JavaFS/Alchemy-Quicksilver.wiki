@@ -16,9 +16,9 @@ Joris
 > * Blockers: None for the foreseeable future
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on project1 during the weekend. Try to catch up on setting up docker.
+> * Today: Continue catching up with docker and work on project1.
+> * Blockers: Bug issues. Was not able to connect successfully webhooks to Jenkins.
 
 Ron Ycong
 > * Yesterday: didn't get work on project as intended and last minute studying for QC

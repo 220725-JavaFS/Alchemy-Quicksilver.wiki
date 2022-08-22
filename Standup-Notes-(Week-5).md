@@ -1,9 +1,9 @@
 ## Stand Up (8/22/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Progressed on the Project.
+> * Today: Will do more with the Project, and QC.
+> * Blockers: More Project stuff.  
 
 Matthew Nelson 
 > * Yesterday: Less progress than I wanted

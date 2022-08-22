@@ -6,9 +6,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Less progress than I wanted
+> * Today: work more on orm (finish today or tomorrow if possible)
+> * Blockers: my own focus
 
 Joris 
 > * Yesterday: Worked on QC studying and got a decent amount of code down for my project.

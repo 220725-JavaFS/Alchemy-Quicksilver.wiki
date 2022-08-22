@@ -21,6 +21,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: didn't get work on project as intended and last minute studying for QC
+> * Today: Work on project, focus on the ORM backend side
+> * Blockers: localhost error(Tim is going to take a look at it after work today)

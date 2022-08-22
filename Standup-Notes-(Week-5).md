@@ -11,9 +11,9 @@ Matthew Nelson
 > * Blockers:
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on QC studying and got a decent amount of code down for my project.
+> * Today: Working on project, reviewing daily notes, and review quiz.
+> * Blockers: None for the foreseeable future
 
 Jarib Rivas 
 > * Yesterday:

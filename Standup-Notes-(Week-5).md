@@ -24,3 +24,30 @@ Ron Ycong
 > * Yesterday: didn't get work on project as intended and last minute studying for QC
 > * Today: Work on project, focus on the ORM backend side
 > * Blockers: localhost error(Tim is going to take a look at it after work today)
+
+## Stand Up (8/23/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

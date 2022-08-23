@@ -38,9 +38,9 @@ Matthew Nelson
 > * Blockers: Will my return object marshal well into a JSON?
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Fell asleep and caught up on lack of sleep from weekend.
+> * Today: Full steam ahead on project 1.
+> * Blockers: None.
 
 Jarib Rivas 
 > * Yesterday:

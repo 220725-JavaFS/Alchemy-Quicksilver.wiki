@@ -28,9 +28,9 @@ Ron Ycong
 ## Stand Up (8/23/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Worked Project 1 some more, recognize what I did wrong.
+> * Today: Will refactor Project 1.
+> * Blockers: Computer shut down half way through a method and deleted some of my progress. 
 
 Matthew Nelson 
 > * Yesterday: Project progress

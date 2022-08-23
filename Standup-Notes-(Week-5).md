@@ -48,6 +48,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on p1 orm side
+> * Today: Continue on p1 and review some notes for p1
+> * Blockers: No blockers

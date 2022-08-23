@@ -33,9 +33,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Project progress
+> * Today: more work
+> * Blockers: Will my return object marshal well into a JSON?
 
 Joris 
 > * Yesterday:

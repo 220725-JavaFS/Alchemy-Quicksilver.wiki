@@ -43,9 +43,9 @@ Joris
 > * Blockers: None.
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on p1 orm. Caught up with lectures and docker(containers set up).
+> * Today: plan to work a tad bit more on p1 orm. ANd prepare for Wednesday meet and greet with Fidelity.
+> * Blockers: reflection in ORM.
 
 Ron Ycong
 > * Yesterday: Worked on p1 orm side

@@ -70,9 +70,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Didn't get much done due to weekly chores. Researched a bit about Fidelity.
+> * Today: Plan to work on project1 regardless (ORM side).
+> * Blockers: Time management. 
 
 Ron Ycong
 > * Yesterday:

@@ -75,6 +75,6 @@ Jarib Rivas
 > * Blockers: Time management. 
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on p1
+> * Today: continue to work p1, get DB going
+> * Blockers: none

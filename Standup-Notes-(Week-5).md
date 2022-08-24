@@ -51,3 +51,30 @@ Ron Ycong
 > * Yesterday: Worked on p1 orm side
 > * Today: Continue on p1 and review some notes for p1
 > * Blockers: No blockers
+
+## Stand Up (8/24/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

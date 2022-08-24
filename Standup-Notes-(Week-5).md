@@ -65,9 +65,9 @@ Matthew Nelson
 > * Blockers: My own focus
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Continued doing work on project 1.
+> * Today: Full focus on project 1
+> * Blockers: none.
 
 Jarib Rivas 
 > * Yesterday: Didn't get much done due to weekly chores. Researched a bit about Fidelity.

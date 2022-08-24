@@ -55,9 +55,9 @@ Ron Ycong
 ## Stand Up (8/24/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Worked exclusively on P1, reviewed notes for the day. 
+> * Today: Will continue working on P1.
+> * Blockers: Figuring out more with the ORM. 
 
 Matthew Nelson 
 > * Yesterday:

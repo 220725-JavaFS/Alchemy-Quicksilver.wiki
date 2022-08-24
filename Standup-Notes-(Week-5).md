@@ -60,9 +60,9 @@ Nigel Barnes
 > * Blockers: Figuring out more with the ORM. 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: A little progress
+> * Today: More progress
+> * Blockers: My own focus
 
 Joris 
 > * Yesterday:

@@ -87,9 +87,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Project progress
+> * Today: More progress
+> * Blockers: My own focus
 
 Joris 
 > * Yesterday:

@@ -92,9 +92,9 @@ Matthew Nelson
 > * Blockers: My own focus
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on project 1. Worked on controller layer.
+> * Today: Continuing to work on project 1.
+> * Blockers: Time remaining
 
 Jarib Rivas 
 > * Yesterday: worked on Project1 ORM. Updating and Inserting objects into database.

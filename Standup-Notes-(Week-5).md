@@ -82,9 +82,9 @@ Ron Ycong
 ## Stand Up (8/25/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Didn't do much with the project. 
+> * Today: Working more with the ORM.
+> * Blockers: Misunderstanding the servlets. 
 
 Matthew Nelson 
 > * Yesterday: Project progress

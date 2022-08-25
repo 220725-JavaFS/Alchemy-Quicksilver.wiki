@@ -97,9 +97,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on Project1 ORM. Updating and Inserting objects into database.
+> * Today: Continue working on ORM on retrieving information from database.
+> * Blockers: knowledge of java techniques
 
 Ron Ycong
 > * Yesterday: worked on project1, setup connection and added dao back in

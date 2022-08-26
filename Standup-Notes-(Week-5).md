@@ -124,9 +124,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on ORM. Have to finish organizing it up and test it. 
+> * Today: Plan to organize webapp and connect it to ORM via functions.
+> * Blockers: no blockers.
 
 Ron Ycong
 > * Yesterday:

@@ -119,9 +119,9 @@ Matthew Nelson
 > * Blockers: My own focus
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on webapp side and got server running and returns at /videogame endpoint
+> * Today: Work on the ORM side.
+> * Blockers: Time.
 
 Jarib Rivas 
 > * Yesterday: worked on ORM. Have to finish organizing it up and test it. 

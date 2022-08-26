@@ -109,9 +109,9 @@ Ron Ycong
 ## Stand Up (8/26/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Worked exclusively on Project 1. Feel like I made progress.
+> * Today: Will continue with Project 1 work. 
+> * Blockers: None right now. 
 
 Matthew Nelson 
 > * Yesterday: Worked on ORM

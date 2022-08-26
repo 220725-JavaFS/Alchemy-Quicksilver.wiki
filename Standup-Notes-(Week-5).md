@@ -105,3 +105,30 @@ Ron Ycong
 > * Yesterday: worked on project1, setup connection and added dao back in
 > * Today: continue to work p1, would like to build one on web then build the orm function
 > * Blockers: missing some information(i need to look up)
+
+## Stand Up (8/26/22)
+
+Nigel Barnes 
+> * Yesterday: 
+> * Today:
+> * Blockers: 
+
+Matthew Nelson 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Joris 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Jarib Rivas 
+> * Yesterday:
+> * Today:
+> * Blockers:
+
+Ron Ycong
+> * Yesterday:
+> * Today:
+> * Blockers:

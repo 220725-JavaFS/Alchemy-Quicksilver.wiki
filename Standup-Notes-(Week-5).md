@@ -114,9 +114,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on ORM
+> * Today: Should be able to finish ORM
+> * Blockers: My own focus
 
 Joris 
 > * Yesterday:

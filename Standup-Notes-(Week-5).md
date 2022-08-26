@@ -129,6 +129,6 @@ Jarib Rivas
 > * Blockers: no blockers.
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on webapp and connection.
+> * Today: continue on p1, finish orm function with servlet part completed, rinse and repeat.
+> * Blockers: time as well

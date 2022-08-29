@@ -92,6 +92,10 @@
 
 
 ## Ron Ycong
+>* I was not initially organized in the order flow.
+>* at first I was working just the orm, but switching and working from the front to back helped better understand the process better.
+>* I was confused in the beginning and started working both apps in one project. I later divided it up and I believe that led to errors I couldn't figure out. 
+>* To make the next sprint better, clearer tasks to complete on standups. Planning and organization.  Also, allocating enough time to debug/errors.
 
 
 </details>

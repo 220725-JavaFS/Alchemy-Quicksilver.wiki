@@ -1,4 +1,4 @@
-Sprint Review 1
+# Sprint Review 1
 ## Nigel Barnes 
 > * Was I organized in my approach to completing Sprint tasks?
 > * 1. I was organized in my approach, but my scope was far too broad. Due to being too broad, I wasn't really sure on what side of the program I should start (User or database) and flipped back and forth causing a bit of confusion.
@@ -54,4 +54,4 @@ Sprint Review 1
 
 ***
 
-Sprint review 2
+# Sprint review 2

@@ -1,3 +1,4 @@
+Sprint Review 1
 ## Nigel Barnes 
 > * Was I organized in my approach to completing Sprint tasks?
 > * 1. I was organized in my approach, but my scope was far too broad. Due to being too broad, I wasn't really sure on what side of the program I should start (User or database) and flipped back and forth causing a bit of confusion.
@@ -50,3 +51,7 @@
 > *  What happened during the Sprint that I didn't expect?All the bugs after getting to the database. My understanding of the flow of data with object. Also, time management for the exceptions/errors.
 
 > * How can I make the next Sprint better? Next time, the planning of per section w/functions in conjunction within the timeline. Working user roles through the layers and quick testing after each completed task. Way more communication and more check points based on Standups.
+
+***
+
+Sprint review 2

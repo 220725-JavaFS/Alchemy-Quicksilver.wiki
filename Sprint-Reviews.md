@@ -89,6 +89,15 @@
 
 
 ## Jarib Rivas
+* Was I organized in my approach to completing Sprint tasks?
+Thinking about it now, my approach in completing the SPrint task was decent. I created my webApp first, then tied it to my existing dao file with the changed field values/names. Once i saw it was working, that's when i started to serialized/deserialize my object to SQL and vice versa, to tie it back again to my WebApp. I think this approach is okay, but time consuming.
+* What things that I tried really worked well for me during the project?
+Testing the code frequently. And using Sysouts more often in between lines to track some bugs/issues.
+* What happened during the Sprint that I didn't expect?
+Lots and lots of debugging issues on server side.
+* How can I make the next Sprint better?
+Ask for help sooner, but get stuck on a bug. 
+
 
 
 ## Ron Ycong

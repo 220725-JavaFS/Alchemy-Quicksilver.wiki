@@ -5,8 +5,11 @@
 > * How can I make the next Sprint better?
 
 ***
+<details>
+<summary>Sprint Review 1</summary>
 
 # Sprint Review 1
+
 ## Nigel Barnes 
 > * Was I organized in my approach to completing Sprint tasks?
 > * 1. I was organized in my approach, but my scope was far too broad. Due to being too broad, I wasn't really sure on what side of the program I should start (User or database) and flipped back and forth causing a bit of confusion.
@@ -60,6 +63,12 @@
 
 > * How can I make the next Sprint better? Next time, the planning of per section w/functions in conjunction within the timeline. Working user roles through the layers and quick testing after each completed task. Way more communication and more check points based on Standups.
 
-***
+</details>
+
+<details>
+<summary>Sprint Review 2</summary>
 
 # Sprint review 2
+
+
+</details>

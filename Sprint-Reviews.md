@@ -70,5 +70,19 @@
 
 # Sprint review 2
 
+## Nigel Barnes
+
+
+## Matthew Nelson
+
+
+## Joris Powathil
+
+
+## Jarib Rivas
+
+
+## Ron Ycong
+
 
 </details>

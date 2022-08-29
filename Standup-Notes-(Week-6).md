@@ -21,9 +21,9 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on p1 but couldn't get it to complete functions
+> * Today: called in sick, going to rest as much as possible, get back to a decent place hopefully.
+> * Blockers: 500 error in p1.
 
 ## Stand Up (8/30/22)
 

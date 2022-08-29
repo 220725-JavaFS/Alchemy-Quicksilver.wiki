@@ -74,6 +74,11 @@
 
 
 ## Matthew Nelson
+> * Organized in tasks, not in time.
+> * Working from the top of the orm down worked well
+> * I didn't expect to learn regex
+> * Starting earlier
+
 
 
 ## Joris Powathil

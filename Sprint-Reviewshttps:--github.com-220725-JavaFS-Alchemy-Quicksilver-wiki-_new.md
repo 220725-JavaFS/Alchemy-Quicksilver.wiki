@@ -71,6 +71,10 @@
 # Sprint review 2
 
 ## Nigel Barnes
+> * 1. When it comes to organization, I was very organized, but I abandoned my plans half-way through because I didn't quite understand how to even begin.
+> * 2. I tried really hard to get my object to send to my ORM properly to understand if the ORM could actually understand what the object was. I glad it worked. 
+> * 3. I ran into a NullPointerException when I tried to connect to my database and I was VERY confused that it broke.
+> * 4. For my next Sprint, maybe I'll ask more questions from Tim or Pablo to make sure I'm on the right track. 
 
 
 ## Matthew Nelson

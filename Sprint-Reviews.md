@@ -86,6 +86,15 @@
 
 
 ## Joris Powathil
+> * Was I organized in my approach to completing Sprint tasks?
+> * I was certainly more organized than I was during my last sprint; however, I put a lot of effort into 'incorrect' code since I lacked some direction.
+> * What things that I tried really worked well for me during the project?
+> * I started working earlier on the project and was able to ask my teammates for help earlier because of it. 
+> * What happened during the Sprint that I didn't expect?
+> * During the sprint, it helped me realize that many of my teammates were having issues that were similar to mine. There was no shame in asking for help
+> * How can I make the next Sprint better?
+> * Setting goals and adjusting them as appropriate. 
+
 
 
 ## Jarib Rivas

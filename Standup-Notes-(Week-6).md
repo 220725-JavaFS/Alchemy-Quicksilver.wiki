@@ -11,9 +11,9 @@ Matthew Nelson
 > * Blockers: class
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Caught up on sleep.
+> * Today: Review daily notes and see if there is anything I can start for the project. 
+> * Blockers: None. 
 
 Jarib Rivas 
 > * Yesterday:

@@ -75,9 +75,9 @@ Jarib Rivas
 > * Blockers: No blockers.
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Went over notes from yesterday
+> * Today: study and make some progress on p2
+> * Blockers: no blockers
 
 ## Stand Up (9/1/22)
 

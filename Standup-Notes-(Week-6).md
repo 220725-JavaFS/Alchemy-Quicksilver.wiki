@@ -65,9 +65,9 @@ Matthew Nelson
 > * Blockers: not sure the setup for the frontend repo
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Continue working on my sleep deficit. 
+> * Today: Review daily notes and start preparing for QC for Monday. 
+> * Blockers: None. 
 
 Jarib Rivas 
 > * Yesterday: Studied material from Week 5.

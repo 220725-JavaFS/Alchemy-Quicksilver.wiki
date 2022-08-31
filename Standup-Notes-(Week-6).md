@@ -60,9 +60,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Caught up on sleep from the weekend
+> * Today: set up repos for the team
+> * Blockers: not sure the setup for the frontend repo
 
 Joris 
 > * Yesterday:

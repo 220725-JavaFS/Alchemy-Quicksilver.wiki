@@ -55,9 +55,9 @@ Ron Ycong
 ## Stand Up (8/31/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Prepared by looking at Angular for today.
+> * Today: Want to get some team planning. 
+> * Blockers: No new blockers so far. 
 
 Matthew Nelson 
 > * Yesterday: Caught up on sleep from the weekend

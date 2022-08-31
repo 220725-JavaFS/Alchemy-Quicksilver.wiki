@@ -16,7 +16,7 @@ Joris
 > * Blockers: None. 
 
 Jarib Rivas 
-> * Yesterday:
+> * Yesterday: no standup today
 > * Today:
 > * Blockers:
 
@@ -70,9 +70,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Studied material from Week 5.
+> * Today: Plan to study a tad more material from Week 5 and work on the project.
+> * Blockers: No blockers.
 
 Ron Ycong
 > * Yesterday:

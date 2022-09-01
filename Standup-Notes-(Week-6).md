@@ -87,9 +87,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Worked on project plan
+> * Today: Figure out project timeline
+> * Blockers: Not knowing Spring
 
 Joris 
 > * Yesterday: Reviewed my daily notes in preparation of QC on Monday. 

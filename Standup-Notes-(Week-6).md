@@ -102,9 +102,9 @@ Jarib Rivas
 > * Blockers: None.
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: went over notes and the demo. Didn't get far with the demo, video was down.
+> * Today: start p2 after getting more info.  Start portfolio.
+> * Blockers: more information on p2
 
 ## Stand Up (9/2/22)
 

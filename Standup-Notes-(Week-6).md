@@ -82,9 +82,9 @@ Ron Ycong
 ## Stand Up (9/1/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Studied the Angular stuff and worked on composing the landing page and design. 
+> * Today: Want to continue Angular and hopefully get a good working grasp on the project. 
+> * Blockers: No current. 
 
 Matthew Nelson 
 > * Yesterday:

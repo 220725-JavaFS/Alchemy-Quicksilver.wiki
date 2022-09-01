@@ -92,9 +92,9 @@ Matthew Nelson
 > * Blockers:
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed my daily notes in preparation of QC on Monday. 
+> * Today: Going to continue to do my review and start on some project work. 
+> * Blockers: None.
 
 Jarib Rivas 
 > * Yesterday:

@@ -82,9 +82,9 @@ Ron Ycong
 ## Stand Up (9/1/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Studied Angular and worked on the Project 2 designed. 
+> * Today: Will study more Angular and hopefully actually start the Project 2. 
+> * Blockers: No Blockers. 
 
 Matthew Nelson 
 > * Yesterday: Worked on project plan

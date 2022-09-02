@@ -119,14 +119,14 @@ Matthew Nelson
 > * Blockers:
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: 
+> * Today: 
+> * Blockers: 
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: reviewed Week 5 notes Java, and a tad bit of angular notes on week 6. Waiting for videos to display on revPro.
+> * Today: Would like to review videos on RevPro and study more angular.
+> * Blockers: Angular videos not displaying.
 
 Ron Ycong
 > * Yesterday:

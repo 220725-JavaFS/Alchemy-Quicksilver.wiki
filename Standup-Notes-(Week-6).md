@@ -114,9 +114,9 @@ Nigel Barnes
 > * Blockers: No blockers, yet. 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed Angular stuff
+> * Today: Start wolrking on p2 frontend code
+> * Blockers: not yet
 
 Joris 
 > * Yesterday: 

@@ -109,9 +109,9 @@ Ron Ycong
 ## Stand Up (9/2/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Finished landing page and login page design.
+> * Today:  Will work on the next few pages and study Angular. 
+> * Blockers: No blockers, yet. 
 
 Matthew Nelson 
 > * Yesterday:

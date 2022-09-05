@@ -6,9 +6,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Review Angular
+> * Today: Portfolio and get caught up on angular
+> * Blockers: Angular is a little confusing
 
 Joris 
 > * Yesterday:

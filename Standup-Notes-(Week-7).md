@@ -48,9 +48,9 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: studied notes for QC
+> * Today: Continue working on project
+> * Blockers: still sick from covid
 
 ## Stand Up (9/7/22)
 

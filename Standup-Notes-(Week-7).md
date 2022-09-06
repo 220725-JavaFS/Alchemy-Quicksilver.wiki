@@ -43,9 +43,9 @@ Joris
 > * Blockers: Lack of knowledge but currently bridging the gaps.
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on rev profile and project 2 registration.
+> * Today: continue working on project 2
+> * Blockers: none
 
 Ron Ycong
 > * Yesterday: studied notes for QC

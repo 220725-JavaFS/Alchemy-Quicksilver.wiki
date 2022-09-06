@@ -33,9 +33,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Studied Angular
+> * Today: Starting on project backlog item
+> * Blockers: none yet
 
 Joris 
 > * Yesterday:

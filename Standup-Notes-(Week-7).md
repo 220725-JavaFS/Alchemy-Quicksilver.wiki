@@ -38,9 +38,9 @@ Matthew Nelson
 > * Blockers: none yet
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed Week 6 notes
+> * Today: Plan on working on the project
+> * Blockers: Lack of knowledge but currently bridging the gaps.
 
 Jarib Rivas 
 > * Yesterday:

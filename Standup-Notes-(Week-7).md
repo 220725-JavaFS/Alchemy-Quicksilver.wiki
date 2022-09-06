@@ -28,9 +28,9 @@ Ron Ycong
 ## Stand Up (9/6/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Studied Angular and did some styling/structuring for the project. 
+> * Today: I will start on one of the user stories and figuring out some more styling.
+> * Blockers: Need to work on Page borders.
 
 Matthew Nelson 
 > * Yesterday: Studied Angular

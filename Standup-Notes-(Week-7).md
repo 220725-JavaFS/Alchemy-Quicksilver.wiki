@@ -68,11 +68,12 @@ Joris
 > * Yesterday: Looked our app and the to-dos app took a look at services. 
 > * Today: Plan on grabbing an assign task and begin working on it. 
 > * Blockers:  None.
-
+ 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: reviewed spring notes. worked on signup component for p2. reorganize the merge. 
+> * Today: continue on signup and add more functionality to it. review more spring
+> * Blockers: lack of understanding spring and angular
+
 
 Ron Ycong
 > * Yesterday:  reviewed spring and ran through the demo again

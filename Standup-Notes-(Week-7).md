@@ -65,9 +65,9 @@ Matthew Nelson
 > * Blockers: We haven't covered everything for p2 yet
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Looked our app and the to-dos app took a look at services. 
+> * Today: Plan on grabbing an assign task and begin working on it. 
+> * Blockers:  None.
 
 Jarib Rivas 
 > * Yesterday:

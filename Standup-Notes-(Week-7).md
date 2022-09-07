@@ -75,9 +75,9 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday:  reviewed spring and ran through the demo again
+> * Today: update portfolio, grab another task p2
+> * Blockers: some missing information & Covid(feeling more tired than normal)
 
 ## Stand Up (9/8/22)
 

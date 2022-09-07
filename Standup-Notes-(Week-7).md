@@ -55,9 +55,9 @@ Ron Ycong
 ## Stand Up (9/7/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Studied some Spring to figure out what exactly is going on. 
+> * Today: Want to figure out some focus for Project 2. 
+> * Blockers: I need some more information for the project. 
 
 Matthew Nelson 
 > * Yesterday: Started setting up spring for p2

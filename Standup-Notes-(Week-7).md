@@ -60,9 +60,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Started setting up spring for p2
+> * Today: Finish setting up p2 backend, possibly also pipeline
+> * Blockers: We haven't covered everything for p2 yet
 
 Joris 
 > * Yesterday:

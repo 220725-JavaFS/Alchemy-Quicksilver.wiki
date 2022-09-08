@@ -93,9 +93,9 @@ Matthew Nelson
 > * Blockers: missing info for the backend
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed Spring day 1 and 2 notes.
+> * Today: Grab a task, work on project.
+> * Blockers: None.
 
 Jarib Rivas 
 > * Yesterday:

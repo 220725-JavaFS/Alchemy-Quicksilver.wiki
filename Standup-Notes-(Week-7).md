@@ -103,9 +103,9 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: reviewed notes, looked up some angular for the project
+> * Today: work on project, schedule that appt with interview prep
+> * Blockers: some information, still have a lingering cough
 
 ## Stand Up (9/9/22)
 

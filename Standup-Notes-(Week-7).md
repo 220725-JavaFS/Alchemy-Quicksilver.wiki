@@ -98,9 +98,9 @@ Joris
 > * Blockers: None.
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Caught up on Wednesday Demo (power outages occurring in area). Ran into some problems
+> * Today: Plan to continue working on P2. And review Spring notes
+> * Blockers: Eclipse was giving me errors. Couldn't follow along with Demo.
 
 Ron Ycong
 > * Yesterday: reviewed notes, looked up some angular for the project

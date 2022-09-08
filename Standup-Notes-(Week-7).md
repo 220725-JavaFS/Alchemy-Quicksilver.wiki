@@ -88,9 +88,9 @@ Nigel Barnes
 > * Blockers: None, yet.
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Getting more comfortable with angular and spring
+> * Today: Finally get the backend pushed
+> * Blockers: missing info for the backend
 
 Joris 
 > * Yesterday:

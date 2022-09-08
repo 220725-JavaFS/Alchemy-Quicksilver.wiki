@@ -83,9 +83,9 @@ Ron Ycong
 ## Stand Up (9/8/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Didn't do too much just more styling and more HTML stuff.
+> * Today: Hopefully we can finish more backend stuff, and celebrate birthday. 
+> * Blockers: None, yet.
 
 Matthew Nelson 
 > * Yesterday:

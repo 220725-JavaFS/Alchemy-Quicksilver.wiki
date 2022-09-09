@@ -115,9 +115,9 @@ Nigel Barnes
 > * Blockers: Got confused with storing the password as an int. 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Setup the backend
+> * Today: Finish one p2 task
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday:

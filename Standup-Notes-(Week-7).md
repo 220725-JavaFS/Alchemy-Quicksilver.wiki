@@ -110,9 +110,9 @@ Ron Ycong
 ## Stand Up (9/9/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Worked a bit on the backend for logging in.
+> * Today: Will discuss how to handle storing the password.
+> * Blockers: Got confused with storing the password as an int. 
 
 Matthew Nelson 
 > * Yesterday:

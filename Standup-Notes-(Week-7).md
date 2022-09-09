@@ -125,10 +125,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
-
+> * Yesterday:Reviewed notes on Spring. Worked on profile 2nd phase.
+> * Today: Work on project 2
+> * Blockers: none at the moment, besides general knowledge
 Ron Ycong
 > * Yesterday: finished up portfolio requests, when over the notes some and the interview prep
 > * Today: I would like to get some functionality for exercise front and backend.

@@ -130,6 +130,6 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: finished up portfolio requests, when over the notes some and the interview prep
+> * Today: I would like to get some functionality for exercise front and backend.
+> * Blockers: I'll need more information that I'll look up

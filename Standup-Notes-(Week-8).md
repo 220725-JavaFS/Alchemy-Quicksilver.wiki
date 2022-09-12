@@ -6,9 +6,9 @@ Nigel Barnes
 > * Blockers: 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Backend half of features
+> * Today: finish frontend of features
+> * Blockers: Devops Pipeline not working
 
 Joris 
 > * Yesterday:

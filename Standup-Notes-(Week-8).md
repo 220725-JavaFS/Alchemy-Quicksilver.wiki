@@ -1,9 +1,9 @@
 ## Stand Up (9/12/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Finished login and registration, need to add tests. 
+> * Today: Will finish logging out and and checking the session today. 
+> * Blockers: None so far. 
 
 Matthew Nelson 
 > * Yesterday: Backend half of features

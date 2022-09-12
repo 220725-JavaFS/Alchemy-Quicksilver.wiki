@@ -21,7 +21,7 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday: worked on 92 backend record exercise.
+> * Yesterday: worked on p2 backend record exercise.
 > * Today: get connected with front end(jarib) and do the test on service level
 > * Blockers: none
 

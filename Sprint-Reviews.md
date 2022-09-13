@@ -155,10 +155,14 @@ Ask for help sooner, but get stuck on a bug.
 
 
 ## Jarib Rivas
-> * Was I organized in my approach to completing Sprint tasks?
-> * What things that I tried really worked well for me during the project?
-> * What happened during the Sprint that I didn't expect?
-> * How can I make the next Sprint better?
+> * Q: Was I organized in my approach to completing Sprint tasks?
+> * A: My approach was not organize at first when completing the task. Had to switch a few tasks throughout the project. Also, needed to test during coding - an approach i didn't follow.
+> * Q: What things that I tried really worked well for me during the project?
+> * A: All this was new to me. So trying to maneuver and seeing how all files connect with Angular helped me understand Angular much better.
+> * Q: What happened during the Sprint that I didn't expect?
+> * A: Didn't expect confusion of communication and the switching of variables between the front and back end.
+> * Q: How can I make the next Sprint better?
+> * A: Plan ahead of time. Perhaps create a document for specific details on the project. However, this would require knowledge that we didn't have before? Still, planning ahead will always compensate at the end.
 
 
 ## Ron Ycong

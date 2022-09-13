@@ -135,10 +135,10 @@ Ask for help sooner, but get stuck on a bug.
 
 
 ## Matthew Nelson
-> * Was I organized in my approach to completing Sprint tasks?
-> * What things that I tried really worked well for me during the project?
-> * What happened during the Sprint that I didn't expect?
-> * How can I make the next Sprint better?
+> * Personally, I think I was a little organized, but I could have been better at organizing the team's stuff, in particular, more specific tasks
+> * I was a little surprised how quickly js came back to me after not touching it for almost a year.  
+> * I didn't expect how well the ORM just handled the data without configuration.  With my experience as more of a low level programmer, it was weird to have the code just work how I tell it to without calling anything concrete
+> * I will write clearer, more specific tasks, and be more available to my team to answer questions
 
 
 

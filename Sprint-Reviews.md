@@ -144,9 +144,9 @@ Ask for help sooner, but get stuck on a bug.
 > * What things that I tried really worked well for me during the project?
 > * I think the thing that worked really well for me was pair programming. Having peers near so I could explain my code and subsequently solve multiple bugs.
 > * What happened during the Sprint that I didn't expect?
-> *Being able to feel comfortable enough to go into any file and understand what they are doing. 
+> * Being able to feel comfortable enough to go into any file and understand what they are doing. 
 > * How can I make the next Sprint better?
-> *Either ask questions and clarifying discussions depending on my task. Projects, especially those developed in an agile environment, are changing often and having frequent conversation about what needs to be done. This project I felt I was confused on what order to complete task since a few of them were decoupled.  
+> * Either ask questions and clarifying discussions depending on my task. Projects, especially those developed in an agile environment, are changing often and having frequent conversation about what needs to be done. This project I felt I was confused on what order to complete task since a few of them were decoupled.  
 
 
 

@@ -117,3 +117,48 @@ Ask for help sooner, but get stuck on a bug.
 
 
 </details>
+
+<details>
+<summary>Sprint Review 3</summary>
+
+# Sprint review 2
+
+## Nigel Barnes
+> * What went well?
+> * What didn't go well?
+> * What happened that you didn't expect?
+> * What would you do differently next time? 
+
+
+## Matthew Nelson
+> * What went well?
+> * What didn't go well?
+> * What happened that you didn't expect?
+> * What would you do differently next time?
+
+
+
+## Joris Powathil
+> * What went well?
+> * What didn't go well?
+> * What happened that you didn't expect?
+> * What would you do differently next time?
+
+
+
+## Jarib Rivas
+> * What went well?
+> * What didn't go well?
+> * What happened that you didn't expect?
+> * What would you do differently next time?
+
+
+## Ron Ycong
+> * What went well?
+> * What didn't go well?
+> * What happened that you didn't expect?
+> * What would you do differently next time?
+
+
+</details>
+

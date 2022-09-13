@@ -16,9 +16,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: worked on p2
+> * Today: continue components on p2 and service testing
+> * Blockers: knowledge
 
 Ron Ycong
 > * Yesterday: worked on p2 backend record exercise.

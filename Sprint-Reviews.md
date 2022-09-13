@@ -162,10 +162,10 @@ Ask for help sooner, but get stuck on a bug.
 
 
 ## Ron Ycong
-> * Was I organized in my approach to completing Sprint tasks?
-> * What things that I tried really worked well for me during the project?
-> * What happened during the Sprint that I didn't expect?
-> * How can I make the next Sprint better?
+> * I wasn't as organized as I wanted to be in the beginning. Setting the framework was unorganized, didn't really know what was needed so I just approached it task by task. It got a little better working on a task/function because the directive was more clear. In the end when refactoring, that was working on the fly, not organized at all. 
+> * Initial setup on the front adjusting to angular became much easier. Creating the 2 endpoints before adding the 3rd by id was easier.  Moving on the spot for the third was tough.
+> * I was expecting the backend to become that challenging (third endpoint) when we had to switch and the original plan from models didn't go as plan.
+> * Getting the task clarified as best as possible and time management in getting that done in smaller sections.  For communication, framing questions better so that the help I'm seeking from team can be effective.
 
 
 </details>

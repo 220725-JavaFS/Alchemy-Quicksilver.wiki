@@ -125,9 +125,13 @@ Ask for help sooner, but get stuck on a bug.
 
 ## Nigel Barnes
 > * Was I organized in my approach to completing Sprint tasks?
+> * 1. When it comes to organization, I was very organized at the beginning, but as other people needed that code, things got a little mixed up. 
 > * What things that I tried really worked well for me during the project?
+> * 2. I really enjoyed using the DTO's to get the information to the back end that I need. 
 > * What happened during the Sprint that I didn't expect?
+> * 3. CORS broke the application multiple times, very annoying. 
 > * How can I make the next Sprint better?
+> * 4. Better communication and structure so that things make sense. 
 
 
 ## Matthew Nelson

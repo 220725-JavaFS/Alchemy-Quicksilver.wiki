@@ -121,7 +121,7 @@ Ask for help sooner, but get stuck on a bug.
 <details>
 <summary>Sprint Review 3</summary>
 
-# Sprint review 2
+# Sprint review 3
 
 ## Nigel Barnes
 > * Was I organized in my approach to completing Sprint tasks?

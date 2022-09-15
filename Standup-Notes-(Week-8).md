@@ -87,9 +87,9 @@ Nigel Barnes
 > * Blockers: No blockers currently. 
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Coordinated team stuff
+> * Today: Work on p3 part
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday: Finished 1 on 1s and studied notes 

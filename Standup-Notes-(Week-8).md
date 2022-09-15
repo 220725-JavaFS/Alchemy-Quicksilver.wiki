@@ -102,9 +102,9 @@ Jarib Rivas
 > * Blockers:
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: finished up Portfolio, picked choices for P3
+> * Today: Get started on P3 with Joris/Jarib on function.
+> * Blockers: no blockers
 
 ## Stand Up (9/16/22)
 

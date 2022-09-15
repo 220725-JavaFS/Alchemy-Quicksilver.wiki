@@ -97,9 +97,9 @@ Joris
 > * Blockers: Time.
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday:Completed portfolio. Began QC studying and preparing for interview.
+> * Today: Coordinate with team for assigned p3 tasks. Continue QC studying and prepping for interview. 
+> * Blockers: None.
 
 Ron Ycong
 > * Yesterday: finished up Portfolio, picked choices for P3

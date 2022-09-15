@@ -109,9 +109,9 @@ Ron Ycong
 ## Stand Up (9/16/22)
 
 Nigel Barnes 
-> * Yesterday: 
-> * Today:
-> * Blockers: 
+> * Yesterday: Finished Portfolio, plan for P3. 
+> * Today: Run through P3 plan with the team, figure out some more details for interviews. 
+> * Blockers: No blockers currently. 
 
 Matthew Nelson 
 > * Yesterday:

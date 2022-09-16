@@ -129,6 +129,6 @@ Jarib Rivas
 > * Blockers: No blockers.
 
 Ron Ycong
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Study and prepped for interview
+> * Today: work on p3 and continue to prep for interview/QC
+> * Blockers: none

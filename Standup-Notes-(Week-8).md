@@ -124,9 +124,9 @@ Joris
 > * Blockers:
 
 Jarib Rivas 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Studied QC, went over previous projects.
+> * Today: Plan to do the same, and other things as required for work.
+> * Blockers: No blockers.
 
 Ron Ycong
 > * Yesterday:

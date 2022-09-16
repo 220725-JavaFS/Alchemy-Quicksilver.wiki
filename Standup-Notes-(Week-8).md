@@ -114,9 +114,9 @@ Nigel Barnes
 > * Blockers:
 
 Matthew Nelson 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Model changes for the feature branch
+> * Today: study for interview
+> * Blockers: none at this time
 
 Joris 
 > * Yesterday: Reviewed last 2 weeks of qc notes to prep for QC.

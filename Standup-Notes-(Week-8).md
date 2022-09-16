@@ -119,9 +119,9 @@ Matthew Nelson
 > * Blockers:
 
 Joris 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Reviewed last 2 weeks of qc notes to prep for QC.
+> * Today: Study more QC after work, work on the project 3 during work day, and prep for interview over the weekend. 
+> * Blockers: None.
 
 Jarib Rivas 
 > * Yesterday: Studied QC, went over previous projects.

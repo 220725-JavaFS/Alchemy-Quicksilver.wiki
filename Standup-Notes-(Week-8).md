@@ -109,9 +109,9 @@ Ron Ycong
 ## Stand Up (9/16/22)
 
 Nigel Barnes 
-> * Yesterday:
-> * Today:
-> * Blockers:
+> * Yesterday: Figured out some more ideas for the Angular front-end and studied for QC/interview. 
+> * Today: Want to accomplish at least half of the feature today. 
+> * Blockers: None. 
 
 Matthew Nelson 
 > * Yesterday: Model changes for the feature branch
